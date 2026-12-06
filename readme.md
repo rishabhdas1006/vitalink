@@ -35,7 +35,7 @@ This is a healthcare appointment scheduling system that allows patients to book 
 
 ### Prerequisites
 
--   Node.js 22.12.0 or later
+-   Node.js 22.x (22.12.0 or later)
 -   MongoDB
 
 ### Clone the repository
